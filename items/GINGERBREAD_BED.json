@@ -15,6 +15,8 @@
   "internalname": "GINGERBREAD_BED",
   "crafttext": "",
   "modver": "Firmament 3.2.0-dev+mc1.21.5+g64ef955",
-  "infoType": "",
-  "info": []
+  "infoType": "WIKI_URL",
+  "info": [
+    "https://hypixelskyblock.minecraft.wiki/w/Gingerbread_Bed"
+  ]
 }

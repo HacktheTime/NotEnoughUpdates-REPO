@@ -18,6 +18,8 @@
   "internalname": "PLANTBOY_ADVANCE",
   "crafttext": "",
   "modver": "Firmament 42.0.0+mc1.21.10",
-  "infoType": "",
-  "info": []
+  "infoType": "WIKI_URL",
+  "info": [
+    "https://hypixelskyblock.minecraft.wiki/w/PlantBoy_Advance"
+  ]
 }

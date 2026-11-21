@@ -430,11 +430,13 @@
     "LOG_2",
     "LOG_2-1"
   ],
-  "LOOTING;1": [
-    "LOOTING;2",
-    "LOOTING;3",
-    "LOOTING;4",
-    "LOOTING;5"
+  "LOOTING_NEW;1": [
+    "LOOTING_NEW;2",
+    "LOOTING_NEW;3",
+    "LOOTING_NEW;4",
+    "LOOTING_NEW;5",
+    "LOOTING_NEW;6",
+    "LOOTING_NEW;7"
   ],
   "LUCK;1": [
     "LUCK;2",
@@ -3453,13 +3455,6 @@
   "PET_SKIN_SCATHA_ALBINO": [
     "PET_SKIN_SCATHA_GOLDEN",
     "PET_SKIN_SCATHA_DARK"
-  ],
-  "SUNDER;1": [
-    "SUNDER;2",
-    "SUNDER;3",
-    "SUNDER;4",
-    "SUNDER;5",
-    "SUNDER;6"
   ],
   "MELON_DICER_3": [
     "MELON_DICER_2",
